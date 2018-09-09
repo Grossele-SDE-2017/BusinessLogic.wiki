@@ -15,7 +15,7 @@ Updates the specified person passed by parameter
 
 Deletes the person identified by the IdPerson
     
-## PLace
+## Place
     
 
      `int createPlace(int idPerson, Place place);`
